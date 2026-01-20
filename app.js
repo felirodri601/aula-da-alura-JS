@@ -10,7 +10,7 @@ function ExibirTextoNaTela(tag, texto) {
 
 function ExibirMensagemInicial() {
     ExibirTextoNaTela("h1", "Jogo do numero secreto");
-    ExibirTextoNaTela(".texto__paragrafo", "Escolha um numero entre 1 e 30");
+    ExibirTextoNaTela(".texto__paragrafo", "Descubra o numero entre 1 e 30");
 }
 
 ExibirMensagemInicial();
